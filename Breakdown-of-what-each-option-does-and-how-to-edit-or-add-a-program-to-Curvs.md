@@ -53,6 +53,9 @@ The option would then be `2s3Bang=["steam://rungameid/271590"]`
 # 2. The Image option
 This one is a very easy step thanks to the internet. All you have to do is do a Google image search for the text `(Program name) Material/Metro/Flat icon`. For an example I've Googled `GTA V metro icon` and found [this image](http://orig14.deviantart.net/0c00/f/2015/100/8/9/gta_v_icon__png__by_starl0rd84-d8p7l8q.png) by StArL0rd84 on Deviantart.
 
+**Due to a bug in Rainmeter, your images might end up with jaggy edges. You can avoid this bug by resizing your images to (RingCenterSize*2 + 2)**
+**That would be 122x122 (60*2+2) with the default RingCenterSize of 60**
+
 Now download the image and copy it to the image directory. This can be found at `[Your Documents]\Rainmeter\Skins\Curvs\@resources\Images\`. As an example I've renamed it to `GTAV.png`.
 
 The Image option would look like this in our case:
