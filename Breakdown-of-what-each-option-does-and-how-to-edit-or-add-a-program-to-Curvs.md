@@ -8,7 +8,7 @@ Section buttons in Curvs have 3 basic options:
 2. An image to display when the section button is hovered
 3. A color for the section button when it is hovered
 
-Each option is prefixed with two numbers, the ring index and the section index. If the section does not have an image assigned to it you can hover over a it to get it's info.
+Each option is prefixed with two numbers, the ring index and the section index. If the section does not have an image assigned to it you can hover over it to get its info.
 
 Example:  
   ![](http://i.imgur.com/vyrleva.png)  
@@ -48,12 +48,15 @@ To get the program path from a shortcut:
 
 To convert the path to a bang, we just need to place it between a pair of square brackets. For example `["steam://rungameid/271590"]`
 
-The option would then be `2s3Bang=["steam://rungameid/271590"]`
+The Bang option would then be
+```
+2s3Bang=["steam://rungameid/271590"]
+```
 
 # 2. The Image option
 This one is a very easy step thanks to the internet. All you have to do is do a Google image search for the text `(Program name) Material/Metro/Flat icon`. For an example I've Googled `GTA V metro icon` and found [this image](http://orig14.deviantart.net/0c00/f/2015/100/8/9/gta_v_icon__png__by_starl0rd84-d8p7l8q.png) by StArL0rd84 on Deviantart.
 
-**Due to a bug in Rainmeter, your images might end up with jaggy edges. You can avoid this bug by resizing your images to (RingCenterSize*2 + 2)**
+**Due to a bug in Rainmeter, your images might end up with jaggy edges. You can avoid this bug by resizing your images to (RingCenterSize*2 + 2).**  
 **That would be 122x122 (60*2+2) with the default RingCenterSize of 60**
 
 Now download the image and copy it to the image directory. This can be found at `[Your Documents]\Rainmeter\Skins\Curvs\@resources\Images\`. As an example I've renamed it to `GTAV.png`.
@@ -79,7 +82,7 @@ Getting this one is pretty simple if you know how to use any image editor. Paint
 * You should see something like this, the numbers that I've drawn a red box around are what we are interested in  
   ![](http://i.imgur.com/0Efwaj8.png)
 
-Our color option would look like this:
+In our case the color option would look like this:
 ```
 2s3Color=218,229,214
 ```
